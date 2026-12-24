@@ -1,0 +1,284 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+
+    <link rel="icon" href="{% static 'home/images/logo.svg' %}">
+
+    <link rel="stylesheet" href="{% static 'home/css/style.css' %}">
+
+    <script src="{% static 'home/js/app.js' %}" defer></script>
+</head>
+
+<body>
+
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-home" viewBox="0 0 48 48">
+      <path class="tone" d="M11 20 24 9l13 11v20H11z"/>
+      <path d="M5 24 24 8l19 16M11 19v21h26V19M20 40V29h8v11"/>
+    </symbol>
+    <symbol id="i-blog" viewBox="0 0 48 48">
+      <path d="M34 17V10a4 4 0 0 0-4-4H10a4 4 0 0 0-4 4v28a4 4 0 0 0 4 4h20a4 4 0 0 0 4-4M13 15h14M13 23h10M13 31h6"/>
+      <path class="tone" d="M40 18 27 31l-2 8 8-2 13-13z"/>
+    </symbol>
+    <symbol id="i-projects" viewBox="0 0 48 48">
+      <path class="tone" d="M24 6 43 16 24 26 5 16z"/>
+      <path d="m5 24 19 10 19-10M5 32l19 10 19-10"/>
+    </symbol>
+    <symbol id="i-about" viewBox="0 0 48 48">
+      <circle class="tone" cx="22" cy="17" r="8"/>
+      <path d="M6 42c1-9 7-13 16-13s15 4 16 13M40 5v8M36 9h8"/>
+    </symbol>
+    <symbol id="i-contact" viewBox="0 0 48 48">
+      <path class="tone" d="M8 7h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H22l-10 8v-8H8a4 4 0 0 1-4-4V11a4 4 0 0 1 4-4z"/>
+      <path d="M14 17h20M14 25h12"/>
+    </symbol>
+    <symbol id="i-admin" viewBox="0 0 48 48">
+      <path d="M5 11h38M5 24h38M5 37h38"/>
+      <circle class="tone" cx="16" cy="11" r="5"/>
+      <circle class="tone" cx="33" cy="24" r="5"/>
+      <circle class="tone" cx="21" cy="37" r="5"/>
+    </symbol>
+    <symbol id="i-who" viewBox="0 0 48 48">
+      <rect x="4" y="9" width="40" height="30" rx="4"/>
+      <circle class="tone" cx="16" cy="20" r="4.5"/>
+      <path d="M9 32c1-4 3.500-5 7-5s6 1 7 5M29 20h9M29 28h6"/>
+    </symbol>
+    <symbol id="i-goal" viewBox="0 0 48 48">
+      <path d="M32 12a17 17 0 1 0 6 7"/>
+      <circle class="tone" cx="22" cy="27" r="8"/>
+      <path d="M22 27 41 8M33 7h9v9"/>
+    </symbol>
+    <symbol id="i-build" viewBox="0 0 48 48">
+      <rect class="tone" x="15" y="8" width="18" height="15" rx="2"/>
+      <rect x="4" y="26" width="18" height="15" rx="2"/>
+      <rect x="26" y="26" width="18" height="15" rx="2"/>
+    </symbol>
+    <symbol id="i-source" viewBox="0 0 48 48">
+      <circle class="tone tone-only" cx="24" cy="24" r="13"/>
+      <path d="M14 13 4 24l10 11M34 13l10 11-10 11M28 8l-8 32"/>
+    </symbol>
+    <symbol id="i-bell" viewBox="0 0 48 48">
+      <path class="tone" d="M12 33V21a12 12 0 0 1 24 0v12l4 4H8z"/>
+      <path d="M19 42c2 3 8 3 10 0M24 4v5"/>
+    </symbol>
+    <symbol id="i-language" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/>
+    </symbol>
+    <symbol id="i-github" viewBox="0 0 24 24">
+      <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.06c-3.1.68-3.76-1.32-3.76-1.32-.51-1.29-1.24-1.64-1.24-1.64-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.24.92.1-.72.39-1.21.71-1.49-2.48-.28-5.09-1.24-5.09-5.51 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.41.11-2.94 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.66.11 2.94.71.78 1.15 1.77 1.15 2.99 0 4.28-2.61 5.22-5.1 5.5.4.35.76 1.03.76 2.08v3.05c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9z"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 48 48">
+      <path d="M11 37 37 11M17 11h20v20"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#main" data-en="Skip to content">رفتن به محتوای صفحه</a>
+
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="#about">
+        <img class="brand-mark" src="{% static 'home/images/logo.svg' %}" width="36" height="36" alt="">
+        <span data-en="Amir Hossein Bahrami">امیرحسین بهرامی</span>
+      </a>
+
+      <nav class="site-nav" aria-label="ناوبری اصلی" data-en-aria-label="Main navigation">
+        <a href="#open-source" data-en="Open source">متن‌باز</a>
+        <a href="#pages" data-en="What’s coming">بخش‌های سایت</a>
+        <a href="#notify" data-en="Notify me">خبرم کن</a>
+        <a href="#github" data-en="GitHub">گیت‌هاب</a>
+      </nav>
+
+      <button class="lang-button" id="lang-button" type="button"
+              aria-label="تغییر زبان به انگلیسی" data-en-aria-label="Switch language to Persian"
+              title="تغییر زبان به انگلیسی" data-en-title="Switch language to Persian">
+        <svg class="icon" aria-hidden="true"><use href="#i-language"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <section class="intro shell" id="about" aria-labelledby="intro-title">
+      <div class="intro-top">
+        <div class="intro-copy">
+          <h1 id="intro-title" data-en="Hi, I’m Amir Hossein Bahrami">سلام، من امیرحسین بهرامی هستم</h1>
+          <p class="lead" data-en="I’m learning web development by building my own website. This page is here until the full site launches.">دارم وب یاد می‌گیرم و سایت شخصی‌ام را می‌سازم. این صفحه تا روز لانچ سایت اصلی اینجاست.</p>
+          <div class="actions">
+            <a class="button" href="#notify" data-en="Tell me when it launches">از لانچ باخبرم کن</a>
+            <a class="button button-quiet" href="#pages" data-en="See what’s coming">بخش‌های آینده را ببین</a>
+          </div>
+        </div>
+
+        <nav class="site-map" aria-label="نقشه‌ی سایت آینده" data-en-aria-label="Map of the future site">
+          <ul class="map-grid">
+            <li data-page="home"><a href="#page-home">
+              <svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span data-en="Home">خانه</span></a></li>
+            <li data-page="blog"><a href="#page-blog">
+              <svg class="icon" aria-hidden="true"><use href="#i-blog"/></svg><span data-en="Blog">وبلاگ</span></a></li>
+            <li data-page="about"><a href="#page-about">
+              <svg class="icon" aria-hidden="true"><use href="#i-about"/></svg><span data-en="About me">درباره من</span></a></li>
+            <li data-page="projects"><a href="#page-projects">
+              <svg class="icon" aria-hidden="true"><use href="#i-projects"/></svg><span data-en="Projects">پروژه‌ها</span></a></li>
+            <li data-page="contact"><a href="#page-contact">
+              <svg class="icon" aria-hidden="true"><use href="#i-contact"/></svg><span data-en="Contact">ارتباط با من</span></a></li>
+            <li data-page="admin"><a href="#page-admin">
+              <svg class="icon" aria-hidden="true"><use href="#i-admin"/></svg><span data-en="Admin panel">پنل مدیریت</span></a></li>
+          </ul>
+          <p class="map-note" data-en="The site map, still being put together. Pick a piece to read about it.">نقشه‌ی سایت که هنوز در حال چیدن است. برای توضیح، یک قطعه را انتخاب کنید.</p>
+        </nav>
+      </div>
+
+      <div class="facts">
+        <div class="fact">
+          <svg class="icon" aria-hidden="true"><use href="#i-who"/></svg>
+          <h2 data-en="Who I am">چه کسی هستم</h2>
+          <p data-en="I’m Amir Hossein, and I’m on my way to learning the web.">امیرحسین هستم و در مسیر یادگیری وب قدم برمی‌دارم.</p>
+        </div>
+        <div class="fact">
+          <svg class="icon" aria-hidden="true"><use href="#i-goal"/></svg>
+          <h2 data-en="My goal">هدفم چیست</h2>
+          <p data-en="To learn by doing, and to have a place to show my work.">با ساختن یاد بگیرم و جایی برای معرفی نمونه‌کارهایم داشته باشم.</p>
+        </div>
+        <div class="fact">
+          <svg class="icon" aria-hidden="true"><use href="#i-build"/></svg>
+          <h2 data-en="What I’m doing now">الان مشغول چه کاری هستم</h2>
+          <p data-en="Building this very website, one section at a time.">ساخت همین سایت، بخش به بخش.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="open-source" id="open-source" aria-labelledby="source-title">
+      <div class="shell source-grid">
+        <div>
+          <svg class="icon icon-large" aria-hidden="true"><use href="#i-source"/></svg>
+          <h2 id="source-title" data-en="Take the code and make it yours">کد را بردارید و مال خودتان کنید</h2>
+          <p data-en="I plan to share the source code of this site with everyone. Anyone who likes it can use it for their own personal website and customize it.">قصد دارم سورس کد این سایت را در اختیار همه بگذارم. هر کس خواست، می‌تواند از آن برای سایت شخصی خودش استفاده و آن را شخصی‌سازی کند.</p>
+        </div>
+
+        <div class="demo">
+          <h3 data-en="Try it with your name and color">با اسم و رنگ خودتان امتحان کنید</h3>
+          <div class="demo-controls">
+            <div class="field">
+              <label for="demo-name" data-en="Name on the site">اسم روی سایت</label>
+              <input id="demo-name" type="text" maxlength="24" autocomplete="off">
+            </div>
+            <fieldset class="swatches">
+              <legend data-en="Site color">رنگ سایت</legend>
+              <label class="swatch swatch-turquoise">
+                <input type="radio" name="demo-color" value="turquoise" checked>
+                <span class="visually-hidden" data-en="Turquoise">فیروزه‌ای</span>
+              </label>
+              <label class="swatch swatch-violet">
+                <input type="radio" name="demo-color" value="violet">
+                <span class="visually-hidden" data-en="Violet">بنفش</span>
+              </label>
+              <label class="swatch swatch-lime">
+                <input type="radio" name="demo-color" value="lime">
+                <span class="visually-hidden" data-en="Lime">لیمویی</span>
+              </label>
+            </fieldset>
+          </div>
+          <div class="preview">
+            <div class="preview-bar"><i></i><i></i><i></i></div>
+            <p class="preview-title">
+              <span data-en="Hi, I’m">سلام، من</span>
+              <bdi id="preview-name"></bdi>
+              <span data-en="">هستم</span>
+            </p>
+            <div class="preview-lines"><i></i><i></i></div>
+            <div class="preview-blocks"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="pages" aria-labelledby="pages-title">
+      <div class="section-head">
+        <h2 id="pages-title" data-en="What the full site will have">سایت اصلی چه بخش‌هایی دارد</h2>
+        <p data-en="Five sections for visitors, and a panel that runs them all.">پنج بخش برای بازدیدکننده‌ها و یک پنل برای مدیریت همه‌ی آن‌ها.</p>
+      </div>
+
+      <div class="pages-grid">
+        <article class="page" id="page-home" data-page="home">
+          <svg class="icon icon-large" aria-hidden="true"><use href="#i-home"/></svg>
+          <h3 data-en="Home">خانه</h3>
+          <p data-en="A quick introduction, with the latest articles and selected projects.">معرفی کوتاه من، همراه با تازه‌ترین مقاله‌ها و پروژه‌های منتخب.</p>
+        </article>
+        <article class="page" id="page-blog" data-page="blog">
+          <svg class="icon icon-large" aria-hidden="true"><use href="#i-blog"/></svg>
+          <h3 data-en="Blog">وبلاگ</h3>
+          <p data-en="Articles about what I learn along the way.">مقاله‌هایی درباره‌ی چیزهایی که در این مسیر یاد می‌گیرم.</p>
+        </article>
+        <article class="page" id="page-about" data-page="about">
+          <svg class="icon icon-large" aria-hidden="true"><use href="#i-about"/></svg>
+          <h3 data-en="About me">درباره من</h3>
+          <p data-en="My story, my skills and the path I’m on.">داستان من، مهارت‌هایم و مسیری که در آن هستم.</p>
+        </article>
+        <article class="page" id="page-projects" data-page="projects">
+          <svg class="icon icon-large" aria-hidden="true"><use href="#i-projects"/></svg>
+          <h3 data-en="Projects">پروژه‌ها</h3>
+          <p data-en="Samples of my work, with a short note on how each one was made.">نمونه‌کارهایم، با توضیح کوتاهی درباره‌ی چگونگی ساخت هر کدام.</p>
+        </article>
+        <article class="page" id="page-contact" data-page="contact">
+          <svg class="icon icon-large" aria-hidden="true"><use href="#i-contact"/></svg>
+          <h3 data-en="Contact">ارتباط با من</h3>
+          <p data-en="A simple way to send me a message.">راهی ساده برای فرستادن پیام به من.</p>
+        </article>
+        <article class="page" id="page-admin" data-page="admin">
+          <svg class="icon icon-large" aria-hidden="true"><use href="#i-admin"/></svg>
+          <h3 data-en="Admin panel">پنل مدیریت</h3>
+          <p data-en="Where I’ll manage the whole site: articles, projects, messages and settings.">جایی برای مدیریت کل سایت: مقاله‌ها، پروژه‌ها، پیام‌ها و تنظیمات.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shell notify" id="notify" aria-labelledby="notify-title">
+      <div>
+        <svg class="icon icon-large" aria-hidden="true"><use href="#i-bell"/></svg>
+        <h2 id="notify-title" data-en="Hear about the launch">روز لانچ خبرتان می‌کنم</h2>
+        <p data-en="Leave your name and email, and I’ll write to you when the site is ready.">اسم و ایمیلتان را بنویسید تا وقتی سایت آماده شد، به شما ایمیل بزنم.</p>
+      </div>
+
+      <form class="notify-form" id="notify-form" novalidate>
+        <div class="field">
+          <label for="name" data-en="Name">اسم</label>
+          <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+          <p class="field-error" id="name-error"></p>
+        </div>
+        <div class="field">
+          <label for="email" data-en="Email">ایمیل</label>
+          <input id="email" name="email" type="email" dir="ltr" autocomplete="email"
+                 placeholder="name@example.com" required aria-describedby="email-error">
+          <p class="field-error" id="email-error"></p>
+        </div>
+
+        <input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <button class="button" id="submit-button" type="submit">خبرم کن</button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </section>
+
+    <section class="shell github" id="github" aria-labelledby="github-title">
+      <a class="github-link" href="https://github.com/Amir-Hossein-Bahrami" target="_blank" rel="noopener">
+        <svg class="icon icon-large github-mark" aria-hidden="true"><use href="#i-github"/></svg>
+        <span class="github-copy">
+          <strong id="github-title" role="heading" aria-level="2" data-en="Follow the code on GitHub">کد را در گیت‌هاب دنبال کنید</strong>
+          <span data-en="Visit my GitHub profile">مشاهده پروفایل گیت‌هاب من</span>
+        </span>
+        <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        <span class="visually-hidden" data-en="(opens in a new tab)">(در زبانه‌ی جدید باز می‌شود)</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <span data-en="Amir Hossein Bahrami">امیرحسین بهرامی</span>
+    <a href="#about" data-en="Back to top">بازگشت به بالا</a>
+  </footer>
+</body>
+</html>
